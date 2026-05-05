@@ -1,0 +1,14 @@
+[plugin]
+name = "fledge-plugin-regex"
+version = "0.1.0"
+description = "Test, match, and explain regular expressions from the terminal"
+author = "corvid-agent"
+
+[[commands]]
+name = "regex"
+description = "Test and analyze regular expressions"
+binary = "bin/fledge-regex"
+
+[hooks]
+build = "bash build.sh"
+post_install = "bash build.sh"
